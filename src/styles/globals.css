@@ -4,7 +4,10 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Custom Screen Size */
-@custom-variant max-2xl (@media (max-width: 1535px));
+@theme {
+  --breakpoint-xs: 30rem;
+}
+/* for all responsive variants */
 
 @theme inline {
   --font-sans: var(--font-mont);
